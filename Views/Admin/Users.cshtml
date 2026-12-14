@@ -1,0 +1,112 @@
+﻿@using PlotLayout3D.Entities
+@model List<AppUser>
+@{
+    ViewData["Title"] = "User & access management";
+    var roles = ViewBag.Roles as List<Role> ?? new();
+    var permissions = ViewBag.Permissions as List<Permission> ?? new();
+}
+<div class="app-shell container-fluid px-lg-5">
+    <div class="page-heading">
+        <div>
+            <div class="eyebrow">ADMINISTRATION</div>
+            <h1>Users & <em>access.</em></h1>
+            <p>Manage account access, roles and permission assignments.</p>
+        </div><div class="d-flex gap-2"><a asp-action="Roles" class="btn btn-outline-dark">Manage roles</a><a asp-action="CreateUser" class="btn btn-primary">+ Create user</a></div>
+    </div>
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-warning">@TempData["Error"]</div>
+    }
+    <div class="content-card mb-4">
+        <div class="card-heading">
+            <div>
+                <h3>Registered users</h3>
+                <p>Create accounts, assign roles and manage access.</p>
+            </div>
+        </div>
+        <div class="table-responsive">
+            <table class="table pn-table">
+                <thead>
+                    <tr>
+                        <th>USER</th>
+                        <th>EMAIL</th>
+                        <th>ROLE</th>
+                        <th>STATUS</th>
+                        <th>ACCESS</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var u in Model)
+                    {
+                        <tr>
+                            <td><b>@u.FullName</b></td>
+                            <td>@u.Email</td>
+                            <td>
+                                <form asp-action="SetRole" method="post" class="d-flex gap-2">
+                                    <input type="hidden" name="userId" value="@u.Id" />
+                                    <select class="form-select form-select-sm" name="roleId" style="max-width:130px">
+                                        @foreach (var r in roles)
+                                        {
+                                            <option value="@r.Id" selected="@(u.UserRoles.Any(x => x.RoleId == r.Id) ? "selected" : null)">@r.Name</option>
+                                        }
+                                    </select>
+                                    <button class="btn btn-sm btn-outline-dark">Save</button>
+                                </form>
+                            </td>
+                            <td>@(u.IsActive ? "Active" : "Disabled")</td>
+                            <td>
+                                <form asp-action="ToggleUser" method="post">
+                                    <input type="hidden" name="id" value="@u.Id" />
+                                    <button class="btn btn-sm @(u.IsActive ? "btn-outline-danger" : "btn-outline-success")">@(u.IsActive ? "Disable" : "Enable")</button>
+                                </form>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div class="content-card">
+        <div class="card-heading">
+            <div>
+                <h3>Permission catalogue</h3>
+                <p>Permissions assigned to each role.</p>
+            </div>
+        </div>
+        <div class="table-responsive">
+            <table class="table pn-table">
+                <thead>
+                    <tr>
+                        <th>PERMISSION</th>
+                        @foreach (var role in roles)
+                        {
+                            <th>@role.Name</th>
+                        }
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var p in permissions)
+                    {
+                        <tr>
+                            <td>
+                                <b>@p.Name</b><small class="d-block">@p.Description</small>
+                            </td>
+                            @foreach (var role in roles)
+                            {
+                                <td>
+                                    <form asp-action="TogglePermission" method="post">
+                                        <input type="hidden" name="roleId" value="@role.Id" /><input type="hidden" name="permissionId" value="@p.Id" /><button class="btn btn-sm @(p.RolePermissions.Any(x => x.RoleId == role.Id) ? "btn-success" : "btn-outline-secondary")">@(p.RolePermissions.Any(x => x.RoleId == role.Id) ? "Enabled" : "Enable")</button>
+                                    </form>
+                                </td>
+                            }
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

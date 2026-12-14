@@ -1,0 +1,331 @@
+:root {
+    --border: #222;
+    --accent: #2563eb;
+    --bg: #f4f6f8;
+    --road: #f59e0b
+}
+
+* {
+    box-sizing: border-box
+}
+
+html, body {
+    margin: 0;
+    font-family: "Segoe UI",Arial,sans-serif;
+    background: var(--bg);
+    color: #111
+}
+
+.page {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px
+}
+
+.title-bar {
+    background: #fff;
+    border: 1px solid var(--border);
+    padding: 10px 16px
+}
+
+    .title-bar h1 {
+        margin: 0;
+        font-size: clamp(.8rem,1.5vw,1.05rem);
+        line-height: 1.4;
+        letter-spacing: .2px
+    }
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) 360px;
+    gap: 12px
+}
+
+.viewport-card {
+    position: relative;
+    background: #fff;
+    border: 1px solid var(--border);
+    min-height: 560px;
+    height: 68vh;
+    overflow: hidden
+}
+
+#viewport {
+    position: absolute;
+    inset: 0
+}
+
+    #viewport canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+        touch-action: none
+    }
+
+.toolbar {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 5;
+    display: flex;
+    gap: 6px
+}
+
+    .toolbar button {
+        border: 1px solid #cbd5e1;
+        background: #fff;
+        padding: 6px 12px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: .85rem
+    }
+
+        .toolbar button.active, .toolbar button:hover {
+            background: var(--accent);
+            color: #fff;
+            border-color: var(--accent)
+        }
+
+.compass {
+    position: absolute;
+    top: 8px;
+    right: 10px;
+    width: 72px;
+    z-index: 5;
+    pointer-events: none
+}
+
+.legend-3d {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    display: flex;
+    gap: 12px;
+    background: rgba(255,255,255,.9);
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: .78rem;
+    z-index: 5;
+    flex-wrap: wrap
+}
+
+.sw {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border: 1px solid #666;
+    margin-right: 4px;
+    vertical-align: -2px
+}
+
+.tooltip {
+    position: absolute;
+    z-index: 6;
+    pointer-events: none;
+    background: #111;
+    color: #fff;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: .78rem
+}
+
+.details {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    width: 280px;
+    background: #fff;
+    border: 1px solid #cbd5e1;
+    border-top: 4px solid var(--accent);
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0,0,0,.2);
+    padding: 14px 16px;
+    z-index: 7
+}
+
+    .details h2 {
+        margin: 0 0 8px;
+        font-size: 1.1rem
+    }
+
+    .details dl {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 6px 14px;
+        margin: 0
+    }
+
+    .details dt {
+        color: #555;
+        font-size: .85rem
+    }
+
+    .details dd {
+        margin: 0;
+        font-weight: 600;
+        text-align: right
+    }
+
+    .details .close {
+        position: absolute;
+        top: 6px;
+        right: 10px;
+        border: 0;
+        background: none;
+        font-size: 1.4rem;
+        cursor: pointer;
+        line-height: 1
+    }
+
+.badge {
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: .78rem;
+    color: #fff;
+    background: #16a34a
+}
+
+    .badge.Booked {
+        background: #d97706
+    }
+
+    .badge.Sold {
+        background: #dc2626
+    }
+
+.plot-tables {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    max-height: 68vh;
+    overflow: auto;
+    align-items: start
+}
+
+.plot-table, .patta {
+    border-collapse: collapse;
+    width: 100%;
+    background: #fff;
+    font-size: .78rem
+}
+
+    .plot-table th, .plot-table td, .patta th, .patta td {
+        border: 1px solid var(--border);
+        padding: 3px 6px;
+        text-align: center
+    }
+
+    .plot-table th {
+        position: sticky;
+        top: 0;
+        background: #e5e7eb;
+        z-index: 1
+    }
+
+    .plot-table tbody tr {
+        cursor: pointer
+    }
+
+        .plot-table tbody tr:hover {
+            background: #dbeafe
+        }
+
+        .plot-table tbody tr.active {
+            background: var(--accent);
+            color: #fff
+        }
+
+.bottom {
+    display: grid;
+    grid-template-columns: 200px minmax(0,1fr) 260px;
+    gap: 12px;
+    align-items: stretch
+}
+
+.legend-box, .engineer {
+    background: #fff;
+    border: 1px solid var(--border);
+    padding: 10px 14px;
+    font-size: .8rem;
+    display: flex;
+    flex-direction: column;
+    gap: 6px
+}
+
+.engineer {
+    justify-content: center;
+    font-size: .95rem
+}
+
+.box-title {
+    font-weight: 700;
+    border-bottom: 1px solid #999;
+    padding-bottom: 3px
+}
+
+.line {
+    display: inline-block;
+    width: 28px;
+    height: 7px;
+    margin-right: 6px;
+    border: 1px solid #333
+}
+
+    .line.red {
+        background: #ef4444
+    }
+
+    .line.yellow {
+        background: #fde047
+    }
+
+    .line.orange {
+        background: var(--road)
+    }
+
+.patta caption {
+    font-weight: 700;
+    padding: 6px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-bottom: 0
+}
+
+@media (max-width:1000px) {
+    .content {
+        grid-template-columns: 1fr
+    }
+
+    .plot-tables {
+        max-height: 360px
+    }
+
+    .bottom {
+        grid-template-columns: 1fr
+    }
+}
+
+@media (max-width:600px) {
+    .viewport-card {
+        min-height: 440px;
+        height: 60vh
+    }
+
+    .details {
+        left: 8px;
+        right: 8px;
+        bottom: 8px;
+        width: auto
+    }
+
+    .legend-3d {
+        display: none
+    }
+
+    .compass {
+        width: 52px
+    }
+}

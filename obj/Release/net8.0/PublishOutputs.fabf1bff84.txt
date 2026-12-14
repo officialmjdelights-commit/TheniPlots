@@ -1,0 +1,6 @@
+D:\FreeLancing_Project\PlotLayout3D\obj\Release\net8.0\PubTmp\Out\PlotLayout3D.exe
+D:\FreeLancing_Project\PlotLayout3D\obj\Release\net8.0\PubTmp\Out\Data\layout.json
+D:\FreeLancing_Project\PlotLayout3D\obj\Release\net8.0\PubTmp\Out\PlotLayout3D.dll
+D:\FreeLancing_Project\PlotLayout3D\obj\Release\net8.0\PubTmp\Out\PlotLayout3D.deps.json
+D:\FreeLancing_Project\PlotLayout3D\obj\Release\net8.0\PubTmp\Out\PlotLayout3D.runtimeconfig.json
+D:\FreeLancing_Project\PlotLayout3D\obj\Release\net8.0\PubTmp\Out\PlotLayout3D.pdb

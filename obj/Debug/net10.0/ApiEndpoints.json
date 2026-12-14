@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "PlotLayout3D.Controllers.LayoutApiController",
+    "Method": "GetLayout",
+    "RelativePath": "api/layout",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PlotLayout3D.Controllers.LayoutApiController",
+    "Method": "GetPlot",
+    "RelativePath": "api/plots/{plotNo}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "plotNo",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

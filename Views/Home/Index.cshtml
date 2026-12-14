@@ -1,0 +1,95 @@
+@using PlotLayout3D.Entities
+@{
+    ViewData["Title"] = "Find your next plot"; 
+    var plots = ViewBag.Plots as List<Plot> ?? new();
+}
+<section class="hero">
+    <div class="container">
+        <div class="row align-items-center gy-5">
+            <div class="col-lg-6">
+                <div class="eyebrow">
+                    <span></span> A clearer way to find your land
+                </div>
+                <h1>Find the ground<br />for your <em>next chapter.</em></h1>
+                <p class="hero-copy">Explore thoughtfully planned plots, walk through interactive layouts and make confident property decisions.</p>
+                <div class="d-flex gap-3 flex-wrap">
+                    @* <a class="btn btn-primary btn-lg" asp-controller="Dashboard" asp-action="ViewPlots">Explore properties <span>↗</span></a> *@
+                    @if (User.Identity?.IsAuthenticated == true)
+                    {
+                        <a class="btn btn-primary btn-lg" asp-controller="Dashboard" asp-action="ViewPlots">Explore properties <span>↗</span></a>
+                    }
+                    else
+                    {
+                        <a class="btn btn-primary btn-lg" asp-controller="Account" asp-action="Login"
+                           asp-route-returnUrl="@Url.Action("ViewPlots", "Dashboard")">Explore properties <span>↗</span></a>
+                    }
+                    <a class="btn btn-light btn-lg" href="#how">How it works</a>
+                </div>
+                <div class="hero-proof">
+                    <div class="avatar-stack"><i>R</i><i>A</i><i>M</i></div>
+                    <span><b>Simple, transparent discovery</b><small>Every detail, right where you need it.</small></span>
+                </div>
+            </div>
+            @* <div class="col-lg-6">
+                <div class="hero-visual">
+                    <div class="visual-top">
+                        <span>FEATURED DEVELOPMENT</span>
+                        <span class="live-dot">● LIVE</span>
+                    </div>
+                    <div class="visual-land">
+                        <div class="land-grid">
+                            <div class="land-road"></div>
+                            @for (int i = 0; i < 12; i++)
+                            {
+                                <div class="land-plot">@((i + 1).ToString("00"))</div>
+                            }
+                        </div>
+                        <div class="land-pin">⌖</div>
+                    </div>
+                    <div class="visual-caption">
+                        <div><b>Green Valley</b><small>Theni, Tamil Nadu</small></div>
+                        <div class="text-end"><b>From ₹15 L</b><small>Residential plots</small></div>
+                    </div>
+                </div>
+                <div class="floating-note">
+                    <span>↗</span>
+                    <div>
+                        <b>Explore in 3D</b><small>Every angle. Every detail.</small>
+                    </div>
+                </div>
+            </div>
+        *@
+        </div>
+    </div>
+</section>
+<section class="section-pad" id="how"><div class="container"><div class="section-head"><div><div class="eyebrow">DISCOVER WITH CONFIDENCE</div><h2>Your land search,<br /><em>made simpler.</em></h2></div><p>From first look to final shortlist, everything you need to understand a property is in one place.</p></div><div class="row g-4 mt-3"><div class="col-md-4"><div class="feature-card"><div class="feature-icon">⌕</div><h4>Explore listings</h4><p>Browse available plots and compare location, area, price and facing.</p></div></div><div class="col-md-4"><div class="feature-card"><div class="feature-icon">◇</div><h4>See it in 3D</h4><p>Rotate the layout, zoom in and select individual plots to inspect details.</p></div></div><div class="col-md-4"><div class="feature-card"><div class="feature-icon">⌖</div><h4>Know the location</h4><p>See properties on a map and discover what is around the development.</p></div></div></div></div></section>
+<section class="section-pad soft-section">
+    <div class="container">
+        <div class="section-head">
+            <div>
+                <div class="eyebrow">A PLACE TO BEGIN</div><h2>Featured <em>plots.</em></h2>
+            </div>
+            <a asp-controller="Dashboard" asp-action="ViewPlots" class="text-link">View all properties ↗</a>
+        </div>
+        <div class="row g-4 mt-2">
+            @foreach (var p in plots)
+            {
+                <div class="col-md-4">
+                    <a class="property-card" asp-controller="Plots" asp-action="Details" asp-route-id="@p.Id">
+                        <div class="property-art">
+                            <span class="status-pill">@p.Status</span>
+                            <div class="mini-plan"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                        </div>
+                        <div class="property-body">
+                            <small>@p.Location</small>
+                            <h5>@p.ProjectName · @p.PlotNumber</h5>
+                            <div class="property-meta">
+                                <span>@p.AreaSqFt.ToString("N0") sq.ft</span><b>₹@p.Price.ToString("N0")</b>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            }
+        </div>
+    </div>
+</section>

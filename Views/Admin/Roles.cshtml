@@ -1,0 +1,74 @@
+﻿@using PlotLayout3D.Entities
+@model List<Role>
+@{
+    ViewData["Title"] = "Role management";
+    var permissions = ViewBag.Permissions as List<Permission> ?? new();
+}
+<div class="app-shell container-fluid px-lg-5">
+    <div class="page-heading">
+        <div>
+            <div class="eyebrow">ADMINISTRATION</div>
+            <h1>Roles & <em>permissions.</em></h1>
+            <p>Create roles and review the permission catalogue.</p>
+        </div>
+        <div class="d-flex gap-2">
+            <a asp-action="Users" class="btn btn-outline-dark">Users</a>
+            <a asp-action="CreateRole" class="btn btn-primary">+ Create role</a>
+        </div>
+    </div>
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+    <div class="content-card mb-4">
+        <div class="card-heading">
+            <div>
+                <h3>Configured roles</h3>
+                <p>Roles available for account assignment.</p>
+            </div>
+        </div>
+        <div class="table-responsive">
+            <table class="table pn-table">
+                <thead>
+                    <tr>
+                        <th>ROLE</th>
+                        <th>DESCRIPTION</th>
+                        <th>USERS</th>
+                        <th>PERMISSIONS</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var role in Model)
+                    {
+                        <tr>
+                            <td><b>@role.Name</b></td>
+                            <td>@(string.IsNullOrWhiteSpace(role.Description) ? "—" : role.Description)</td>
+                            <td>@role.UserRoles.Count</td>
+                            <td>@role.RolePermissions.Count</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div class="content-card">
+        <div class="card-heading">
+            <div>
+                <h3>Permission catalogue</h3>
+                <p>Permissions can be assigned to roles from Users & access.</p>
+            </div>
+            <a asp-action="Users" class="btn btn-sm btn-outline-dark">Manage permissions</a>
+        </div>
+        <div class="row g-3">
+            @foreach (var permission in permissions)
+            {
+                <div class="col-md-6 col-xl-4">
+                    <div class="permission-tile">
+                        <b>@permission.Name</b>
+                        <p>@permission.Description</p>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>

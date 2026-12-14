@@ -1,0 +1,2005 @@
+{
+ "title": "PLAN SHOWING THE PROPOSED LAYOUT IN S.NO - 426/4A, 426/11A, 431/2D, 431/3B3B1, 431/3C1A, 431/3C2A, 431/9  KODUVILARPATTI PANCHAYAT, KODUVILARPATTI VILLAGE, THENI TALUK, THENI DISTRICT.",
+ "plots": [
+  {
+   "plotNo": 1,
+   "points": [
+    [
+     68,
+     330
+    ],
+    [
+     86,
+     330
+    ],
+    [
+     86,
+     365
+    ],
+    [
+     68,
+     365
+    ]
+   ],
+   "facing": "North - 12.00 M Wide Road",
+   "areaSqFt": 1821.92,
+   "areaCent": 4.18,
+   "status": "Available"
+  },
+  {
+   "plotNo": 2,
+   "points": [
+    [
+     86,
+     330
+    ],
+    [
+     104,
+     330
+    ],
+    [
+     104,
+     365
+    ],
+    [
+     86,
+     365
+    ]
+   ],
+   "facing": "North - 12.00 M Wide Road",
+   "areaSqFt": 1841.94,
+   "areaCent": 4.22,
+   "status": "Available"
+  },
+  {
+   "plotNo": 3,
+   "points": [
+    [
+     104,
+     330
+    ],
+    [
+     122,
+     330
+    ],
+    [
+     122,
+     365
+    ],
+    [
+     104,
+     365
+    ]
+   ],
+   "facing": "North - 12.00 M Wide Road",
+   "areaSqFt": 2058.04,
+   "areaCent": 4.72,
+   "status": "Available"
+  },
+  {
+   "plotNo": 4,
+   "points": [
+    [
+     122,
+     330
+    ],
+    [
+     140,
+     330
+    ],
+    [
+     140,
+     365
+    ],
+    [
+     122,
+     365
+    ]
+   ],
+   "facing": "North - 12.00 M Wide Road",
+   "areaSqFt": 1996.67,
+   "areaCent": 4.58,
+   "status": "Available"
+  },
+  {
+   "plotNo": 5,
+   "points": [
+    [
+     140,
+     330
+    ],
+    [
+     158,
+     330
+    ],
+    [
+     158,
+     365
+    ],
+    [
+     140,
+     365
+    ]
+   ],
+   "facing": "North - 12.00 M Wide Road",
+   "areaSqFt": 1935.79,
+   "areaCent": 4.44,
+   "status": "Available"
+  },
+  {
+   "plotNo": 6,
+   "points": [
+    [
+     158,
+     330
+    ],
+    [
+     176,
+     330
+    ],
+    [
+     176,
+     365
+    ],
+    [
+     158,
+     365
+    ]
+   ],
+   "facing": "North - 12.00 M Wide Road",
+   "areaSqFt": 1873.92,
+   "areaCent": 4.3,
+   "status": "Available"
+  },
+  {
+   "plotNo": 7,
+   "points": [
+    [
+     176,
+     330
+    ],
+    [
+     194,
+     330
+    ],
+    [
+     194,
+     365
+    ],
+    [
+     176,
+     365
+    ]
+   ],
+   "facing": "North - 12.00 M Wide Road",
+   "areaSqFt": 1629.37,
+   "areaCent": 3.74,
+   "status": "Available"
+  },
+  {
+   "plotNo": 8,
+   "points": [
+    [
+     194,
+     330
+    ],
+    [
+     212,
+     330
+    ],
+    [
+     212,
+     365
+    ],
+    [
+     194,
+     365
+    ]
+   ],
+   "facing": "North - 12.00 M Wide Road",
+   "areaSqFt": 1704.38,
+   "areaCent": 3.91,
+   "status": "Available"
+  },
+  {
+   "plotNo": 9,
+   "points": [
+    [
+     212,
+     330
+    ],
+    [
+     230,
+     330
+    ],
+    [
+     230,
+     365
+    ],
+    [
+     212,
+     365
+    ]
+   ],
+   "facing": "North - 12.00 M Wide Road",
+   "areaSqFt": 1704.38,
+   "areaCent": 3.91,
+   "status": "Available"
+  },
+  {
+   "plotNo": 10,
+   "points": [
+    [
+     230,
+     330
+    ],
+    [
+     248,
+     330
+    ],
+    [
+     248,
+     365
+    ],
+    [
+     230,
+     365
+    ]
+   ],
+   "facing": "North - 12.00 M Wide Road",
+   "areaSqFt": 1803.81,
+   "areaCent": 4.14,
+   "status": "Available"
+  },
+  {
+   "plotNo": 11,
+   "points": [
+    [
+     296,
+     330
+    ],
+    [
+     320,
+     330
+    ],
+    [
+     320,
+     365
+    ],
+    [
+     296,
+     365
+    ]
+   ],
+   "facing": "North - 12.00 M Wide Road",
+   "areaSqFt": 1864.17,
+   "areaCent": 4.28,
+   "status": "Available"
+  },
+  {
+   "plotNo": 12,
+   "points": [
+    [
+     320,
+     330
+    ],
+    [
+     344,
+     330
+    ],
+    [
+     344,
+     365
+    ],
+    [
+     320,
+     365
+    ]
+   ],
+   "facing": "North - 12.00 M Wide Road",
+   "areaSqFt": 1715.04,
+   "areaCent": 3.93,
+   "status": "Available"
+  },
+  {
+   "plotNo": 13,
+   "points": [
+    [
+     344,
+     330
+    ],
+    [
+     368,
+     330
+    ],
+    [
+     368,
+     365
+    ],
+    [
+     344,
+     365
+    ]
+   ],
+   "facing": "North - 12.00 M Wide Road",
+   "areaSqFt": 1715.04,
+   "areaCent": 3.93,
+   "status": "Available"
+  },
+  {
+   "plotNo": 14,
+   "points": [
+    [
+     368,
+     330
+    ],
+    [
+     392,
+     330
+    ],
+    [
+     392,
+     365
+    ],
+    [
+     368,
+     365
+    ]
+   ],
+   "facing": "North - 12.00 M Wide Road",
+   "areaSqFt": 1715.04,
+   "areaCent": 3.93,
+   "status": "Available"
+  },
+  {
+   "plotNo": 15,
+   "points": [
+    [
+     392,
+     330
+    ],
+    [
+     416,
+     330
+    ],
+    [
+     416,
+     365
+    ],
+    [
+     392,
+     365
+    ]
+   ],
+   "facing": "North - 12.00 M Wide Road",
+   "areaSqFt": 1917.71,
+   "areaCent": 4.4,
+   "status": "Available"
+  },
+  {
+   "plotNo": 16,
+   "points": [
+    [
+     411,
+     268
+    ],
+    [
+     434,
+     268
+    ],
+    [
+     434,
+     304
+    ],
+    [
+     411,
+     304
+    ]
+   ],
+   "facing": "South - 12.00 M Wide Road",
+   "areaSqFt": 1686.63,
+   "areaCent": 3.87,
+   "status": "Available"
+  },
+  {
+   "plotNo": 17,
+   "points": [
+    [
+     388,
+     268
+    ],
+    [
+     411,
+     268
+    ],
+    [
+     411,
+     304
+    ],
+    [
+     388,
+     304
+    ]
+   ],
+   "facing": "South - 12.00 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 18,
+   "points": [
+    [
+     365,
+     268
+    ],
+    [
+     388,
+     268
+    ],
+    [
+     388,
+     304
+    ],
+    [
+     365,
+     304
+    ]
+   ],
+   "facing": "South - 12.00 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 19,
+   "points": [
+    [
+     342,
+     268
+    ],
+    [
+     365,
+     268
+    ],
+    [
+     365,
+     304
+    ],
+    [
+     342,
+     304
+    ]
+   ],
+   "facing": "South - 12.00 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 20,
+   "points": [
+    [
+     319,
+     268
+    ],
+    [
+     342,
+     268
+    ],
+    [
+     342,
+     304
+    ],
+    [
+     319,
+     304
+    ]
+   ],
+   "facing": "South - 12.00 M Wide Road",
+   "areaSqFt": 1775.4,
+   "areaCent": 4.07,
+   "status": "Available"
+  },
+  {
+   "plotNo": 21,
+   "points": [
+    [
+     296,
+     268
+    ],
+    [
+     319,
+     268
+    ],
+    [
+     319,
+     304
+    ],
+    [
+     296,
+     304
+    ]
+   ],
+   "facing": "South - 12.00 M Wide Road",
+   "areaSqFt": 1866.7,
+   "areaCent": 4.28,
+   "status": "Available"
+  },
+  {
+   "plotNo": 22,
+   "points": [
+    [
+     220,
+     268
+    ],
+    [
+     245,
+     268
+    ],
+    [
+     245,
+     304
+    ],
+    [
+     220,
+     304
+    ]
+   ],
+   "facing": "South - 12.00 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 23,
+   "points": [
+    [
+     195,
+     268
+    ],
+    [
+     220,
+     268
+    ],
+    [
+     220,
+     304
+    ],
+    [
+     195,
+     304
+    ]
+   ],
+   "facing": "South - 12.00 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 24,
+   "points": [
+    [
+     170,
+     268
+    ],
+    [
+     195,
+     268
+    ],
+    [
+     195,
+     304
+    ],
+    [
+     170,
+     304
+    ]
+   ],
+   "facing": "South - 12.00 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 25,
+   "points": [
+    [
+     145,
+     268
+    ],
+    [
+     170,
+     268
+    ],
+    [
+     170,
+     304
+    ],
+    [
+     145,
+     304
+    ]
+   ],
+   "facing": "South - 12.00 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 26,
+   "points": [
+    [
+     120,
+     268
+    ],
+    [
+     145,
+     268
+    ],
+    [
+     145,
+     304
+    ],
+    [
+     120,
+     304
+    ]
+   ],
+   "facing": "South - 12.00 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 27,
+   "points": [
+    [
+     95,
+     268
+    ],
+    [
+     120,
+     268
+    ],
+    [
+     120,
+     304
+    ],
+    [
+     95,
+     304
+    ]
+   ],
+   "facing": "South - 12.00 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 28,
+   "points": [
+    [
+     68,
+     268
+    ],
+    [
+     95,
+     268
+    ],
+    [
+     95,
+     304
+    ],
+    [
+     68,
+     304
+    ]
+   ],
+   "facing": "West - Existing Road",
+   "areaSqFt": 2620.67,
+   "areaCent": 6.01,
+   "status": "Available"
+  },
+  {
+   "plotNo": 29,
+   "points": [
+    [
+     68,
+     232
+    ],
+    [
+     95,
+     232
+    ],
+    [
+     95,
+     268
+    ],
+    [
+     68,
+     268
+    ]
+   ],
+   "facing": "West - Existing Road",
+   "areaSqFt": 2101.9,
+   "areaCent": 4.82,
+   "status": "Available"
+  },
+  {
+   "plotNo": 30,
+   "points": [
+    [
+     95,
+     232
+    ],
+    [
+     120,
+     232
+    ],
+    [
+     120,
+     268
+    ],
+    [
+     95,
+     268
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 31,
+   "points": [
+    [
+     120,
+     232
+    ],
+    [
+     145,
+     232
+    ],
+    [
+     145,
+     268
+    ],
+    [
+     120,
+     268
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 32,
+   "points": [
+    [
+     145,
+     232
+    ],
+    [
+     170,
+     232
+    ],
+    [
+     170,
+     268
+    ],
+    [
+     145,
+     268
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 33,
+   "points": [
+    [
+     170,
+     232
+    ],
+    [
+     195,
+     232
+    ],
+    [
+     195,
+     268
+    ],
+    [
+     170,
+     268
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 34,
+   "points": [
+    [
+     195,
+     232
+    ],
+    [
+     220,
+     232
+    ],
+    [
+     220,
+     268
+    ],
+    [
+     195,
+     268
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 35,
+   "points": [
+    [
+     220,
+     232
+    ],
+    [
+     245,
+     232
+    ],
+    [
+     245,
+     268
+    ],
+    [
+     220,
+     268
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 36,
+   "points": [
+    [
+     248,
+     232
+    ],
+    [
+     274,
+     232
+    ],
+    [
+     274,
+     268
+    ],
+    [
+     248,
+     268
+    ]
+   ],
+   "facing": "East - 9.00 M Wide Road",
+   "areaSqFt": 1858.25,
+   "areaCent": 4.26,
+   "status": "Available"
+  },
+  {
+   "plotNo": 37,
+   "points": [
+    [
+     248,
+     268
+    ],
+    [
+     274,
+     268
+    ],
+    [
+     274,
+     304
+    ],
+    [
+     248,
+     304
+    ]
+   ],
+   "facing": "East - 9.00 M Wide Road",
+   "areaSqFt": 1849.81,
+   "areaCent": 4.24,
+   "status": "Available"
+  },
+  {
+   "plotNo": 38,
+   "points": [
+    [
+     296,
+     232
+    ],
+    [
+     323,
+     232
+    ],
+    [
+     323,
+     268
+    ],
+    [
+     296,
+     268
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 39,
+   "points": [
+    [
+     323,
+     232
+    ],
+    [
+     350,
+     232
+    ],
+    [
+     350,
+     268
+    ],
+    [
+     323,
+     268
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 40,
+   "points": [
+    [
+     350,
+     232
+    ],
+    [
+     377,
+     232
+    ],
+    [
+     377,
+     268
+    ],
+    [
+     350,
+     268
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 41,
+   "points": [
+    [
+     377,
+     232
+    ],
+    [
+     404,
+     232
+    ],
+    [
+     404,
+     268
+    ],
+    [
+     377,
+     268
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 42,
+   "points": [
+    [
+     404,
+     232
+    ],
+    [
+     431,
+     232
+    ],
+    [
+     431,
+     268
+    ],
+    [
+     404,
+     268
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 1633.37,
+   "areaCent": 3.75,
+   "status": "Available"
+  },
+  {
+   "plotNo": 43,
+   "points": [
+    [
+     433,
+     232
+    ],
+    [
+     455,
+     232
+    ],
+    [
+     455,
+     304
+    ],
+    [
+     433,
+     304
+    ]
+   ],
+   "facing": "East - Boundary",
+   "areaSqFt": 2972.02,
+   "areaCent": 6.82,
+   "status": "Available"
+  },
+  {
+   "plotNo": 44,
+   "points": [
+    [
+     436,
+     186
+    ],
+    [
+     456,
+     186
+    ],
+    [
+     456,
+     204
+    ],
+    [
+     436,
+     204
+    ]
+   ],
+   "facing": "South - 7.20 M Wide Road",
+   "areaSqFt": 835.41,
+   "areaCent": 1.92,
+   "status": "Available"
+  },
+  {
+   "plotNo": 45,
+   "points": [
+    [
+     422,
+     186
+    ],
+    [
+     436,
+     186
+    ],
+    [
+     436,
+     204
+    ],
+    [
+     422,
+     204
+    ]
+   ],
+   "facing": "South - 7.20 M Wide Road",
+   "areaSqFt": 645.6,
+   "areaCent": 1.48,
+   "status": "Available"
+  },
+  {
+   "plotNo": 46,
+   "points": [
+    [
+     408,
+     186
+    ],
+    [
+     422,
+     186
+    ],
+    [
+     422,
+     204
+    ],
+    [
+     408,
+     204
+    ]
+   ],
+   "facing": "South - 7.20 M Wide Road",
+   "areaSqFt": 645.6,
+   "areaCent": 1.48,
+   "status": "Available"
+  },
+  {
+   "plotNo": 47,
+   "points": [
+    [
+     394,
+     186
+    ],
+    [
+     408,
+     186
+    ],
+    [
+     408,
+     204
+    ],
+    [
+     394,
+     204
+    ]
+   ],
+   "facing": "South - 7.20 M Wide Road",
+   "areaSqFt": 645.6,
+   "areaCent": 1.48,
+   "status": "Available"
+  },
+  {
+   "plotNo": 48,
+   "points": [
+    [
+     380,
+     186
+    ],
+    [
+     394,
+     186
+    ],
+    [
+     394,
+     204
+    ],
+    [
+     380,
+     204
+    ]
+   ],
+   "facing": "South - 7.20 M Wide Road",
+   "areaSqFt": 645.6,
+   "areaCent": 1.48,
+   "status": "Available"
+  },
+  {
+   "plotNo": 49,
+   "points": [
+    [
+     366,
+     186
+    ],
+    [
+     380,
+     186
+    ],
+    [
+     380,
+     204
+    ],
+    [
+     366,
+     204
+    ]
+   ],
+   "facing": "South - 7.20 M Wide Road",
+   "areaSqFt": 645.6,
+   "areaCent": 1.48,
+   "status": "Available"
+  },
+  {
+   "plotNo": 50,
+   "points": [
+    [
+     352,
+     186
+    ],
+    [
+     366,
+     186
+    ],
+    [
+     366,
+     204
+    ],
+    [
+     352,
+     204
+    ]
+   ],
+   "facing": "South - 7.20 M Wide Road",
+   "areaSqFt": 645.6,
+   "areaCent": 1.48,
+   "status": "Available"
+  },
+  {
+   "plotNo": 51,
+   "points": [
+    [
+     338,
+     186
+    ],
+    [
+     352,
+     186
+    ],
+    [
+     352,
+     204
+    ],
+    [
+     338,
+     204
+    ]
+   ],
+   "facing": "South - 7.20 M Wide Road",
+   "areaSqFt": 645.6,
+   "areaCent": 1.48,
+   "status": "Available"
+  },
+  {
+   "plotNo": 52,
+   "points": [
+    [
+     324,
+     186
+    ],
+    [
+     338,
+     186
+    ],
+    [
+     338,
+     204
+    ],
+    [
+     324,
+     204
+    ]
+   ],
+   "facing": "South - 7.20 M Wide Road",
+   "areaSqFt": 645.6,
+   "areaCent": 1.48,
+   "status": "Available"
+  },
+  {
+   "plotNo": 53,
+   "points": [
+    [
+     296,
+     186
+    ],
+    [
+     324,
+     186
+    ],
+    [
+     324,
+     204
+    ],
+    [
+     296,
+     204
+    ]
+   ],
+   "facing": "South - 7.20 M Wide Road",
+   "areaSqFt": 645.6,
+   "areaCent": 1.48,
+   "status": "Available"
+  },
+  {
+   "plotNo": 54,
+   "points": [
+    [
+     241,
+     168
+    ],
+    [
+     271,
+     168
+    ],
+    [
+     271,
+     204
+    ],
+    [
+     241,
+     204
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 2694.47,
+   "areaCent": 6.18,
+   "status": "Available"
+  },
+  {
+   "plotNo": 55,
+   "points": [
+    [
+     217,
+     168
+    ],
+    [
+     241,
+     168
+    ],
+    [
+     241,
+     204
+    ],
+    [
+     217,
+     204
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 1578.92,
+   "areaCent": 3.62,
+   "status": "Available"
+  },
+  {
+   "plotNo": 56,
+   "points": [
+    [
+     193,
+     168
+    ],
+    [
+     217,
+     168
+    ],
+    [
+     217,
+     204
+    ],
+    [
+     193,
+     204
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 1578.92,
+   "areaCent": 3.62,
+   "status": "Available"
+  },
+  {
+   "plotNo": 57,
+   "points": [
+    [
+     169,
+     168
+    ],
+    [
+     193,
+     168
+    ],
+    [
+     193,
+     204
+    ],
+    [
+     169,
+     204
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 1459.14,
+   "areaCent": 3.35,
+   "status": "Available"
+  },
+  {
+   "plotNo": 58,
+   "points": [
+    [
+     145,
+     168
+    ],
+    [
+     169,
+     168
+    ],
+    [
+     169,
+     204
+    ],
+    [
+     145,
+     204
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 1298.28,
+   "areaCent": 2.98,
+   "status": "Available"
+  },
+  {
+   "plotNo": 59,
+   "points": [
+    [
+     121,
+     168
+    ],
+    [
+     145,
+     168
+    ],
+    [
+     145,
+     204
+    ],
+    [
+     121,
+     204
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 1216.12,
+   "areaCent": 2.79,
+   "status": "Available"
+  },
+  {
+   "plotNo": 60,
+   "points": [
+    [
+     95,
+     168
+    ],
+    [
+     121,
+     168
+    ],
+    [
+     121,
+     204
+    ],
+    [
+     95,
+     204
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 2096.97,
+   "areaCent": 4.81,
+   "status": "Available"
+  },
+  {
+   "plotNo": 61,
+   "points": [
+    [
+     296,
+     168
+    ],
+    [
+     324,
+     168
+    ],
+    [
+     324,
+     186
+    ],
+    [
+     296,
+     186
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 1549.44,
+   "areaCent": 3.55,
+   "status": "Available"
+  },
+  {
+   "plotNo": 62,
+   "points": [
+    [
+     324,
+     168
+    ],
+    [
+     337,
+     168
+    ],
+    [
+     337,
+     186
+    ],
+    [
+     324,
+     186
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 645.6,
+   "areaCent": 1.48,
+   "status": "Available"
+  },
+  {
+   "plotNo": 63,
+   "points": [
+    [
+     337,
+     168
+    ],
+    [
+     350,
+     168
+    ],
+    [
+     350,
+     186
+    ],
+    [
+     337,
+     186
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 645.6,
+   "areaCent": 1.48,
+   "status": "Available"
+  },
+  {
+   "plotNo": 64,
+   "points": [
+    [
+     350,
+     168
+    ],
+    [
+     363,
+     168
+    ],
+    [
+     363,
+     186
+    ],
+    [
+     350,
+     186
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 645.6,
+   "areaCent": 1.48,
+   "status": "Available"
+  },
+  {
+   "plotNo": 65,
+   "points": [
+    [
+     363,
+     168
+    ],
+    [
+     376,
+     168
+    ],
+    [
+     376,
+     186
+    ],
+    [
+     363,
+     186
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 645.6,
+   "areaCent": 1.48,
+   "status": "Available"
+  },
+  {
+   "plotNo": 66,
+   "points": [
+    [
+     376,
+     168
+    ],
+    [
+     389,
+     168
+    ],
+    [
+     389,
+     186
+    ],
+    [
+     376,
+     186
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 645.6,
+   "areaCent": 1.48,
+   "status": "Available"
+  },
+  {
+   "plotNo": 67,
+   "points": [
+    [
+     389,
+     168
+    ],
+    [
+     402,
+     168
+    ],
+    [
+     402,
+     186
+    ],
+    [
+     389,
+     186
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 645.6,
+   "areaCent": 1.48,
+   "status": "Available"
+  },
+  {
+   "plotNo": 68,
+   "points": [
+    [
+     402,
+     168
+    ],
+    [
+     415,
+     168
+    ],
+    [
+     415,
+     186
+    ],
+    [
+     402,
+     186
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 645.6,
+   "areaCent": 1.48,
+   "status": "Available"
+  },
+  {
+   "plotNo": 69,
+   "points": [
+    [
+     415,
+     168
+    ],
+    [
+     428,
+     168
+    ],
+    [
+     428,
+     186
+    ],
+    [
+     415,
+     186
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 645.6,
+   "areaCent": 1.48,
+   "status": "Available"
+  },
+  {
+   "plotNo": 70,
+   "points": [
+    [
+     428,
+     168
+    ],
+    [
+     441,
+     168
+    ],
+    [
+     441,
+     186
+    ],
+    [
+     428,
+     186
+    ]
+   ],
+   "facing": "North - 7.20 M Wide Road",
+   "areaSqFt": 645.6,
+   "areaCent": 1.48,
+   "status": "Available"
+  }
+ ],
+ "roads": [
+  {
+   "name": "7.20 M Wide Proposed Road",
+   "points": [
+    [
+     95,
+     152
+    ],
+    [
+     460,
+     152
+    ],
+    [
+     460,
+     168
+    ],
+    [
+     95,
+     168
+    ]
+   ]
+  },
+  {
+   "name": "7.20 M Wide Proposed Road",
+   "points": [
+    [
+     58,
+     204
+    ],
+    [
+     460,
+     204
+    ],
+    [
+     460,
+     232
+    ],
+    [
+     58,
+     232
+    ]
+   ]
+  },
+  {
+   "name": "12.00 M Wide Proposed Road",
+   "points": [
+    [
+     58,
+     304
+    ],
+    [
+     460,
+     304
+    ],
+    [
+     460,
+     330
+    ],
+    [
+     58,
+     330
+    ]
+   ]
+  },
+  {
+   "name": "9.00 M Wide Proposed Road",
+   "points": [
+    [
+     276,
+     118
+    ],
+    [
+     292,
+     118
+    ],
+    [
+     292,
+     400
+    ],
+    [
+     276,
+     400
+    ]
+   ]
+  }
+ ],
+ "existingRoads": [
+  {
+   "name": "10.00 M Wide Existing Road",
+   "points": [
+    [
+     40,
+     110
+    ],
+    [
+     58,
+     110
+    ],
+    [
+     50,
+     400
+    ],
+    [
+     32,
+     400
+    ]
+   ]
+  }
+ ],
+ "parks": [
+  {
+   "name": "Park 1",
+   "points": [
+    [
+     150,
+     112
+    ],
+    [
+     270,
+     112
+    ],
+    [
+     270,
+     150
+    ],
+    [
+     150,
+     150
+    ]
+   ]
+  },
+  {
+   "name": "Park 2",
+   "points": [
+    [
+     298,
+     118
+    ],
+    [
+     398,
+     118
+    ],
+    [
+     398,
+     150
+    ],
+    [
+     298,
+     150
+    ]
+   ]
+  }
+ ],
+ "utilities": [
+  {
+   "name": "EB",
+   "points": [
+    [
+     404,
+     132
+    ],
+    [
+     418,
+     132
+    ],
+    [
+     418,
+     148
+    ],
+    [
+     404,
+     148
+    ]
+   ]
+  },
+  {
+   "name": "LP",
+   "points": [
+    [
+     422,
+     132
+    ],
+    [
+     438,
+     132
+    ],
+    [
+     438,
+     148
+    ],
+    [
+     422,
+     148
+    ]
+   ]
+  }
+ ],
+ "boundary": [
+  [
+   34,
+   108
+  ],
+  [
+   460,
+   108
+  ],
+  [
+   460,
+   400
+  ],
+  [
+   30,
+   400
+  ]
+ ],
+ "patta": [
+  {
+   "sfNo": "426/4A",
+   "areaSqM": 3287.0
+  },
+  {
+   "sfNo": "426/11A",
+   "areaSqM": 6945.0
+  },
+  {
+   "sfNo": "431/2D",
+   "areaSqM": 2100.0
+  },
+  {
+   "sfNo": "431/3B3B1",
+   "areaSqM": 24.0
+  },
+  {
+   "sfNo": "431/3C1A",
+   "areaSqM": 1746.0
+  },
+  {
+   "sfNo": "431/3C2A",
+   "areaSqM": 144.0
+  },
+  {
+   "sfNo": "431/9",
+   "areaSqM": 248.0
+  }
+ ],
+ "engineer": {
+  "role": "ENGINEER",
+  "firm": "RGR ASSOCIATES",
+  "name": "Er.R.GOKUL RAJ"
+ }
+}

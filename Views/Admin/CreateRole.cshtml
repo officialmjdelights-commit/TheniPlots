@@ -1,0 +1,31 @@
+﻿@model CreateRoleViewModel
+@{
+    ViewData["Title"] = "Create role";
+}
+<div class="app-shell container-fluid px-lg-5">
+    <div class="page-heading">
+        <div>
+            <div class="eyebrow">ADMINISTRATION / ACCESS</div>
+            <h1>Create <em>role.</em></h1>
+            <p>Add a role to use when assigning access to users.</p>
+        </div>
+        <a asp-action="Roles" class="btn btn-outline-dark">← Roles</a>
+    </div>
+    <div class="content-card admin-form-card">
+        <form asp-action="CreateRole" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+            <div class="mb-3">
+                <label asp-for="Name" class="form-label">Role name</label>
+                <input asp-for="Name" class="form-control" placeholder="e.g. SalesManager" />
+                <span asp-validation-for="Name" class="text-danger small"></span>
+            </div>
+            <div class="mb-4">
+                <label asp-for="Description" class="form-label">Description</label>
+                <textarea asp-for="Description" class="form-control" rows="3" placeholder="Describe what this role is responsible for."></textarea>
+                <span asp-validation-for="Description" class="text-danger small"></span>
+            </div>
+            <button class="btn btn-primary">Create role</button>
+            <a asp-action="Roles" class="btn btn-outline-dark">Cancel</a>
+        </form>
+    </div>
+</div>

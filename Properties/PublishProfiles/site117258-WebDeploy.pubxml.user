@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAj1OQSQkGgEW8FVwsaMsJQQAAAAACAAAAAAAQZgAAAAEAACAAAAD2QnS+odEgRT0PVoGT/8H0TY0zhr4vhdBMh6Iad/BguQAAAAAOgAAAAAIAACAAAABE/Pal66JyouHNCl4znsOAhL4xiAU+ln+SPD0dJDg04iAAAABHi1Gr+WjWaokju9qDaDlkd/5znyTRLWI4XNooSJE8kkAAAACKufH/mK192gOlHQOT3LnEVxFLDxufHgKP8Dh1AcfZUBJW7sg3IqPtAkK22E6/dIH9IqI6Qj05BiW7xupIxmks</EncryptedPassword>
+    <History>True|2026-12-14T06:22:50.7335007Z||;True|2026-12-13T12:17:38.0513765+05:30||;True|2026-12-13T12:11:47.9225272+05:30||;True|2026-12-13T12:04:00.5654443+05:30||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+</Project>
